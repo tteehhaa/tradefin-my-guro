@@ -178,3 +178,6 @@ labs/day6/roi_cards/roi_kpi_card4.xlsx
 labs/day6/roi_cards/roi_kpi_card5.xlsx
 rehearsal/ok.txt
 # <<< files 브랜치 전용 경로 끝
+
+# macOS 자동 생성 파일
+.DS_Store
